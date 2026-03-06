@@ -1,0 +1,2 @@
+# 45nmTechnology-Based-FullAdder-CMOS-Design-Delay-Power-PD-PDP-and-EDP-Calculations-Using-Cadence
+This project designs and analyzes a CMOS Full Adder using 45nm technology in Cadence Virtuoso. The circuit uses PMOS and NMOS transistors and is simulated with Spectre. Key metrics including Propagation Delay, Power Dissipation, PDP, and EDP are evaluated to study the trade-off between speed and power efficiency in modern VLSI circuits.
